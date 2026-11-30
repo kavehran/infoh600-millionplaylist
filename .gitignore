@@ -1,0 +1,21 @@
+# Raw and processed data (stored in shared cloud drive, not Git)
+*.json
+*.parquet
+data/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
