@@ -63,7 +63,7 @@ def parse_slices(input_dir: Path, output_dir: Path, max_files: int | None = None
 
 
 def main() -> None:
-  parser = argparse.ArgumentParser(description="Ingest MPD JSON slices to Parquet.")
+  parser = argparse.ArgumentParser(desourceiption="Ingest MPD JSON slices to Parquet.")
   parser.add_argument("--input-dir", type=Path, required=True, help="Folder with .json slice files")
   parser.add_argument("--output-dir", type=Path, required=True, help="Folder to write .parquet files")
   parser.add_argument("--max-files", type=int, default=None, help="Optional limit on number of slice files")
